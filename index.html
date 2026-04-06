@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Council Street Football | Official League Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .pl-gradient { background: linear-gradient(135deg, #3d195b 0%, #00ff85 100%); }
+        .csf-accent { color: #00ff85; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex flex-col">
+                    <span class="text-xl font-900 tracking-tighter text-slate-900 italic leading-none">COUNCIL STREET</span>
+                    <span class="text-[10px] font-black tracking-[0.3em] text-purple-600 uppercase">Football League</span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-bold text-[11px] uppercase tracking-widest">
+                    <a href="#home" class="text-purple-600 border-b-2 border-purple-600 pb-1">Home</a>
+                    <a href="#players" class="text-slate-500 hover:text-purple-600 transition">Squad</a>
+                    <a href="#mvps" class="text-slate-500 hover:text-purple-600 transition">MVPs</a>
+                    <a href="#moments" class="text-slate-500 hover:text-purple-600 transition">The Streets</a>
+                </div>
+                <div class="hidden md:block">
+                    <span class="text-[10px] font-black bg-slate-900 text-white px-3 py-1 rounded-full uppercase tracking-tighter">Bnation Media Official</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-4 py-8">
+
+        <section id="mvps" class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-100 relative">
+                <div class="p-2 pl-gradient text-center text-white text-[10px] font-black uppercase tracking-[0.2em]">MVP of the Day</div>
+                <div class="p-8 flex items-center space-x-6">
+                    <div class="w-28 h-28 bg-slate-200 rounded-full overflow-hidden border-4 border-white shadow-lg">
+                        <img src="https://via.placeholder.com/150" alt="Daily MVP" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <h2 class="text-3xl font-900 uppercase italic leading-none mb-1 text-slate-900">King of the Day</h2>
+                        <p class="text-purple-600 font-bold uppercase text-xs tracking-wider">Dynamic Performance • 4 Goals</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-100">
+                <div class="p-2 bg-slate-900 text-center text-white text-[10px] font-black uppercase tracking-[0.2em]">MVP of the Week</div>
+                <div class="p-8 flex items-center space-x-6">
+                    <div class="w-28 h-28 bg-slate-200 rounded-full overflow-hidden border-4 border-white shadow-lg">
+                        <img src="https://via.placeholder.com/150" alt="Weekly MVP" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <h2 class="text-3xl font-900 uppercase italic leading-none mb-1 text-slate-900">Council Legend</h2>
+                        <p class="text-green-500 font-bold uppercase text-xs tracking-wider">Consistency King • 15 Goals Total</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="home" class="mb-16 max-w-2xl mx-auto">
+            <div class="flex items-center justify-between mb-8">
+                <h3 class="text-2xl font-900 uppercase italic tracking-tighter border-l-8 border-purple-600 pl-4">Council Pulse</h3>
+                <div class="flex items-center space-x-2">
+                    <span class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></span>
+                    <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Live from the pitch</span>
+                </div>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 hover:shadow-lg transition-shadow">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-[10px] font-bold text-slate-400 uppercase">Field Reporter • Just Now</span>
+                        <span class="bg-purple-100 text-purple-700 px-2 py-0.5 rounded text-[9px] font-black uppercase">Talking Point</span>
+                    </div>
+                    <p class="font-semibold text-slate-800 leading-snug text-lg">Rumors are flying that the Council Street "Original 14" might be facing a reshuffle tomorrow. Who stays? Who goes? ⚽️</p>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden hover:shadow-lg transition">
+                    <div class="p-6">
+                        <span class="text-[10px] font-bold text-slate-400 uppercase mb-3 block">Match Highlights • 2h ago</span>
+                        <p class="font-bold text-slate-800 mb-4 text-xl italic">"The Council Classic" - Today's 5-4 thriller captured in photos.</p>
+                        <div class="rounded-xl overflow-hidden aspect-video bg-slate-100">
+                            <img src="https://via.placeholder.com/800x450" alt="Match Action" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="players" class="mb-16">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <h2 class="text-5xl font-900 uppercase italic tracking-tighter leading-none">The Squad</h2>
+                    <p class="text-slate-500 font-bold uppercase text-xs tracking-[0.3em] mt-2">Council Street Football Elite 14</p>
+                </div>
+                <div class="mt-4 md:mt-0">
+                    <span class="text-[10px] font-black text-purple-600 bg-purple-50 px-4 py-2 rounded-full uppercase">Official Scout Reports</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <div class="bg-white rounded-[2.5rem] shadow-xl border border-slate-100 overflow-hidden group">
+                    <div class="relative h-80">
+                        <img src="https://via.placeholder.com/400x500" alt="Player" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent"></div>
+                        <div class="absolute bottom-8 left-8">
+                            <h4 class="text-4xl font-900 text-white uppercase italic leading-none tracking-tighter">Binaebi G.</h4>
+                            <p class="text-green-400 text-xs font-black uppercase tracking-widest mt-1">Lead Striker</p>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <div class="grid grid-cols-3 gap-2 mb-8 text-center">
+                            <div class="bg-slate-50 p-3 rounded-2xl">
+                                <p class="text-[9px] font-black text-slate-400 uppercase">Goals</p>
+                                <p class="text-xl font-900">32</p>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-2xl">
+                                <p class="text-[9px] font-black text-slate-400 uppercase">Assists</p>
+                                <p class="text-xl font-900">14</p>
+                            </div>
+                            <div class="bg-purple-50 p-3 rounded-2xl">
+                                <p class="text-[9px] font-black text-purple-400 uppercase">MVPs</p>
+                                <p class="text-xl font-900 text-purple-600">09</p>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-5">
+                            <div>
+                                <div class="flex justify-between text-[10px] font-black uppercase mb-1.5"><span>Pace</span><span class="text-slate-400">98</span></div>
+                                <div class="h-1.5 w-full bg-slate-100 rounded-full"><div class="h-1.5 bg-slate-900 rounded-full" style="width: 98%"></div></div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-[10px] font-black uppercase mb-1.5"><span>Shooting</span><span class="text-slate-400">89</span></div>
+                                <div class="h-1.5 w-full bg-slate-100 rounded-full"><div class="h-1.5 bg-slate-900 rounded-full" style="width: 89%"></div></div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 pt-6 border-t border-slate-100 flex justify-between items-center">
+                            <span class="text-[10px] font-black text-slate-400 uppercase">Form (Last 5)</span>
+                            <div class="flex space-x-1.5">
+                                <div class="w-4 h-4 rounded-full bg-green-500"></div>
+                                <div class="w-4 h-4 rounded-full bg-green-500"></div>
+                                <div class="w-4 h-4 rounded-full bg-green-500"></div>
+                                <div class="w-4 h-4 rounded-full bg-slate-300"></div>
+                                <div class="w-4 h-4 rounded-full bg-red-500"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="moments" class="py-12 bg-slate-900 rounded-[3rem] px-8 md:px-16 text-white mb-16">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-900 uppercase italic tracking-tighter">Council Moments</h2>
+                <p class="text-slate-400 text-xs font-bold uppercase tracking-[0.4em] mt-2">Rumors • Controversies • Trash Talk</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white/5 border border-white/10 p-8 rounded-3xl backdrop-blur-md">
+                    <span class="text-red-500 text-[10px] font-black uppercase tracking-widest block mb-4 underline">Heated Controversy</span>
+                    <h3 class="text-2xl font-800 italic leading-tight mb-4">"The evening session was cut short after a disputed goal. Referee Binaebi stands by his decision."</h3>
+                    <div class="flex items-center space-x-4">
+                        <span class="text-sm font-bold text-slate-500">🔥 142 Hype</span>
+                        <span class="text-sm font-bold text-slate-500">💬 28 Comments</span>
+                    </div>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-8 rounded-3xl backdrop-blur-md">
+                    <span class="text-green-400 text-[10px] font-black uppercase tracking-widest block mb-4 underline">Transfer Rumor</span>
+                    <h3 class="text-2xl font-800 italic leading-tight mb-4">"Rumor has it a new player from the neighboring street is joining the Friday evening showdown."</h3>
+                    <div class="flex items-center space-x-4">
+                        <span class="text-sm font-bold text-slate-500">🔥 89 Hype</span>
+                        <span class="text-sm font-bold text-slate-500">💬 12 Comments</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 py-20">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-10">
+            <div>
+                <h4 class="text-3xl font-900 italic tracking-tighter text-slate-900 leading-none">COUNCIL STREET</h4>
+                <p class="text-purple-600 font-black text-[10px] uppercase tracking-[0.3em] mt-1">Football League Hub</p>
+                <p class="text-slate-400 text-xs font-medium mt-4 max-w-xs">Elevating street football culture to professional standards. Every evening. Every goal.</p>
+            </div>
+            <div class="flex flex-col items-center md:items-end">
+                <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-4">Powered By</p>
+                <span class="text-2xl font-900 italic text-purple-900">BNATION MEDIA</span>
+                <p class="text-[9px] font-bold text-slate-400 mt-6 uppercase tracking-widest">© 2026 Council Street Football | All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+                                                          </html>
+  
